@@ -32,6 +32,8 @@ uploads/
 */uploads/
 tmp_samples/
 demo_samples/
+.cache/
+*/.cache/
 
 # IDE & Editor configs
 .vscode/
